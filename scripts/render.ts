@@ -139,6 +139,16 @@ const writeGrid = async (props: GridProps) => {
   }
 };
 
+const discogsToken = () => {
+  const token = process.env.DISCOGS_TOKEN;
+  if (!token) {
+    throw new Error(
+      "discogs: DISCOGS_TOKEN is not set (use --offline to replay the last fetch)",
+    );
+  }
+  return token;
+};
+
 const main = async () => {
   const dryRun = process.argv.includes("--dry-run");
   /* Local layout iteration re-renders constantly and none of it depends on fresh
@@ -153,7 +163,7 @@ const main = async () => {
 
   const vinyl = offline
     ? await readData("vinyl", zVinyl)
-    : await fetchVinyl(DISCOGS_USER);
+    : await fetchVinyl(DISCOGS_USER, discogsToken());
   const rain = offline ? await readData("rain", zRain) : await fetchRain(today);
 
   if (!offline) {

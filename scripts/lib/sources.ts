@@ -3,11 +3,19 @@ import { z } from "zod";
 
 const USER_AGENT = "thblt-thlgn-profile/1.0 (+https://github.com/thblt-thlgn)";
 
-type FetchJsonProps = { source: string; url: string };
+type FetchJsonProps = {
+  source: string;
+  url: string;
+  headers?: Record<string, string>;
+};
 
-const fetchJson = async ({ source, url }: FetchJsonProps) => {
+const fetchJson = async ({ source, url, headers }: FetchJsonProps) => {
   const response = await fetch(url, {
-    headers: { "user-agent": USER_AGENT, accept: "application/json" },
+    headers: {
+      "user-agent": USER_AGENT,
+      accept: "application/json",
+      ...headers,
+    },
   });
   if (!response.ok) {
     throw new Error(
@@ -42,7 +50,9 @@ const cleanArtist = (name: string) => name.replace(/\s*\(\d+\)\s*$/, "").trim();
 const tally = (counts: Map<string, number>, key: string) =>
   counts.set(key, (counts.get(key) ?? 0) + 1);
 
-export const fetchVinyl = async (username: string) => {
+/* Discogs answers 401 to every call without a token since late November 2026,
+   public collections included. */
+export const fetchVinyl = async (username: string, token: string) => {
   const source = "discogs";
   const releases: z.infer<typeof zDiscogsPage>["releases"] = [];
   let page = 1;
@@ -53,6 +63,7 @@ export const fetchVinyl = async (username: string) => {
       await fetchJson({
         source,
         url: `https://api.discogs.com/users/${username}/collection/folders/0/releases?per_page=100&page=${page}`,
+        headers: { authorization: `Discogs token=${token}` },
       }),
     );
     releases.push(...body.releases);

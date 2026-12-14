@@ -35,6 +35,8 @@ jobs:
       # Aborts and names the failing source rather than rendering a zero, so a
       # bad night leaves yesterday's README in place.
       - run: bun run render
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
 
       # Renders the result through GitHub's own /markdown endpoint and measures
       # it in Chrome at 846px and 343px, light and dark. A layout that overflows
