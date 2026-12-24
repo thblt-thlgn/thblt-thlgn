@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:26:01.242Z",
+  "generatedAt": "2026-12-24T11:38:39.368Z",
   "repository": "aistos-tech/debt-collection",
   "models": 75,
   "migrations": 454,
@@ -10,5 +10,12 @@
   "apps": 7,
   "packages": 10,
   "typescriptLines": 1030140,
-  "firstCommit": "2025-07-15"
+  "firstCommit": "2025-07-15",
+  "habits": {
+    "fixes": 4073,
+    "features": 2280,
+    "nightCommits": 1237,
+    "linesWritten": 1722114,
+    "linesDeleted": 882211
+  }
 }
