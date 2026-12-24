@@ -22,14 +22,15 @@ const zShipping = z.object({
   ),
 });
 
-const zClaude = z.object({
-  commits: z.object({
-    total: z.number(),
-    coAuthored: z.number(),
-    share: z.number(),
+const zShape = z.object({
+  firstCommit: z.string(),
+  habits: z.object({
+    fixes: z.number(),
+    features: z.number(),
+    nightCommits: z.number(),
+    linesWritten: z.number(),
+    linesDeleted: z.number(),
   }),
-  lines: z.object({ added: z.number(), removed: z.number() }),
-  models: z.array(z.object({ name: z.string(), commits: z.number() })),
 });
 
 const zFilms = z.object({
@@ -158,7 +159,7 @@ const main = async () => {
   const today = new Date();
 
   const shipping = await readData("shipping", zShipping);
-  const claude = await readData("claude", zClaude);
+  const shape = await readData("shape", zShape);
   const films = await readData("films", zFilms);
 
   const vinyl = offline
@@ -203,11 +204,12 @@ const main = async () => {
     repositoryNoun:
       shipping.repositories.active === 1 ? "repository" : "repositories",
 
-    claudeCommits: number(claude.commits.total),
-    claudeCoAuthored: number(claude.commits.coAuthored),
-    claudeShare: `${Math.round(claude.commits.share)}%`,
-    linesAdded: number(claude.lines.added),
-    linesRemoved: number(claude.lines.removed),
+    linesWritten: number(shape.habits.linesWritten),
+    linesDeleted: number(shape.habits.linesDeleted),
+    fixes: number(shape.habits.fixes),
+    features: number(shape.habits.features),
+    nightCommits: number(shape.habits.nightCommits),
+    codebaseSince: format(parseISO(shape.firstCommit), "MMMM yyyy"),
 
     filmsRated: number(films.rated),
     filmsWatchlist: number(films.watchlist),
@@ -267,7 +269,7 @@ const main = async () => {
        for a screen reader or a search engine. */
     gridAlt: [
       `${need("contributionsTotal")} contributions across ${need("repositoryCount")} repositories, almost all private.`,
-      `${need("claudeCoAuthored")} of my ${need("claudeCommits")} commits were co-authored with Claude (${need("claudeShare")}).`,
+      `${need("linesWritten")} lines written and ${need("linesDeleted")} deleted on debt-collection, ${need("fixes")} fixes for ${need("features")} features, ${need("nightCommits")} commits between midnight and 6am.`,
       `${need("filmsRated")} films rated, ${need("vinylRecords")} records, ${need("rainyDays")} rainy days in Paris this year.`,
     ].join(" "),
   };
