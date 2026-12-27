@@ -1,26 +1,18 @@
 {
-  "generatedAt": "2026-12-26T09:27:56.930Z",
+  "generatedAt": "2026-12-27T09:51:06.241Z",
   "window": {
-    "from": "2025-12-26T09:27:56.930Z",
-    "to": "2026-12-26T09:27:56.930Z",
+    "from": "2025-12-27T09:51:06.241Z",
+    "to": "2026-12-27T09:51:06.241Z",
     "days": 365
   },
   "contributions": {
-    "total": 12530,
-    "private": 12342,
+    "total": 12513,
+    "private": 12325,
     "public": 188,
-    "activeDays": 265,
-    "calendarDays": 366
+    "activeDays": 264,
+    "calendarDays": 365
   },
   "daily": [
-    {
-      "date": "2025-12-26",
-      "count": 17
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1475,6 +1467,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ],
