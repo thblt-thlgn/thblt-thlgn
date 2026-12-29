@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-28T12:04:30.706Z",
+  "fetchedAt": "2026-12-29T10:29:58.192Z",
   "start": "2026-01-01",
-  "end": "2026-12-25",
-  "days": 359,
+  "end": "2026-12-26",
+  "days": 360,
   "missingDays": 0,
   "rainyDays": 118,
-  "daysWithAnyRain": 197,
-  "millimetres": 712.7,
+  "daysWithAnyRain": 198,
+  "millimetres": 713,
   "wettestDay": 26.1,
   "rainyDayThresholdMm": 1,
   "daily": [
@@ -368,6 +368,7 @@
     10.8,
     0,
     0,
-    0
+    0,
+    0.3
   ]
 }
