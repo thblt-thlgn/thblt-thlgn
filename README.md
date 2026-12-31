@@ -1,16 +1,16 @@
 I build debt-collection software that tries hard not to be unpleasant about it.
 
-Of the `12,517` contributions on this profile in the past year,
-`12,329` are anonymous green squares. You'll have to take my word for it -
+Of the `12,499` contributions on this profile in the past year,
+`12,311` are anonymous green squares. You'll have to take my word for it -
 *ou me croire sur parole.*
 
 <br>
 
 <picture>
-  <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/grid-narrow-dark.svg?v=20261230">
-  <source media="(max-width: 500px)" srcset="assets/grid-narrow-light.svg?v=20261230">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grid-wide-dark.svg?v=20261230">
-  <img alt="12,517 contributions across 17 repositories, almost all private. 1,723,161 lines written and 882,369 deleted on debt-collection, 4,079 fixes for 2,281 features, 1,237 commits between midnight and 6am. 1,103 films rated, 99 records, 119 rainy days in Paris this year." src="assets/grid-wide-light.svg?v=20261230" width="840">
+  <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/grid-narrow-dark.svg?v=20261231">
+  <source media="(max-width: 500px)" srcset="assets/grid-narrow-light.svg?v=20261231">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grid-wide-dark.svg?v=20261231">
+  <img alt="12,499 contributions across 17 repositories, almost all private. 1,723,161 lines written and 882,369 deleted on debt-collection, 4,079 fixes for 2,281 features, 1,237 commits between midnight and 6am. 1,103 films rated, 99 records, 119 rainy days in Paris this year." src="assets/grid-wide-light.svg?v=20261231" width="840">
 </picture>
 
 <br><br><br>
