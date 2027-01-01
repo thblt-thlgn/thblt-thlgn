@@ -1,22 +1,18 @@
 {
-  "generatedAt": "2026-12-31T10:14:52.522Z",
+  "generatedAt": "2027-01-01T10:43:57.051Z",
   "window": {
-    "from": "2025-12-31T10:14:52.522Z",
-    "to": "2026-12-31T10:14:52.522Z",
+    "from": "2026-01-01T10:43:57.051Z",
+    "to": "2027-01-01T10:43:57.051Z",
     "days": 365
   },
   "contributions": {
-    "total": 12499,
-    "private": 12311,
+    "total": 12729,
+    "private": 12541,
     "public": 188,
-    "activeDays": 263,
+    "activeDays": 264,
     "calendarDays": 366
   },
   "daily": [
-    {
-      "date": "2025-12-31",
-      "count": 30
-    },
     {
       "date": "2026-01-01",
       "count": 0
@@ -1447,7 +1443,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 30
+      "count": 32
     },
     {
       "date": "2026-12-25",
@@ -1475,39 +1471,48 @@
     },
     {
       "date": "2026-12-31",
-      "count": 0
+      "count": 204
+    },
+    {
+      "date": "2027-01-01",
+      "count": 54
     }
   ],
   "repositories": {
-    "scanned": 43,
-    "active": 17,
-    "private": 27,
+    "scanned": 44,
+    "active": 18,
+    "private": 28,
     "public": 16
   },
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 1103358,
+      "lines": 1139961,
       "share": 91.3
     },
     {
       "name": "Shell",
-      "lines": 53994,
-      "share": 4.5
+      "lines": 54168,
+      "share": 4.3
     },
     {
       "name": "SQL",
-      "lines": 25170,
+      "lines": 25750,
       "share": 2.1
     },
     {
       "name": "JavaScript",
-      "lines": 12148,
-      "share": 1
+      "lines": 13442,
+      "share": 1.1
     },
     {
       "name": "CSS",
-      "lines": 3881,
+      "lines": 4193,
+      "share": 0.3
+    },
+    {
+      "name": "GritQL",
+      "lines": 3274,
       "share": 0.3
     },
     {
@@ -1516,13 +1521,8 @@
       "share": 0.2
     },
     {
-      "name": "GritQL",
-      "lines": 2560,
-      "share": 0.2
-    },
-    {
       "name": "HTML",
-      "lines": 2183,
+      "lines": 2573,
       "share": 0.2
     },
     {
