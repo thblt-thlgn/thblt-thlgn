@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2027-01-01T10:43:57.051Z",
+  "generatedAt": "2027-01-02T09:55:58.365Z",
   "window": {
-    "from": "2026-01-01T10:43:57.051Z",
-    "to": "2027-01-01T10:43:57.051Z",
+    "from": "2026-01-02T09:55:58.365Z",
+    "to": "2027-01-02T09:55:58.365Z",
     "days": 365
   },
   "commits": {
-    "total": 18660,
-    "coAuthored": 3195,
+    "total": 18678,
+    "coAuthored": 3186,
     "share": 17.1
   },
   "lines": {
-    "added": 393675,
-    "removed": 170286
+    "added": 393402,
+    "removed": 170268
   },
   "models": [
     {
@@ -40,10 +40,6 @@
       "commits": 137
     },
     {
-      "name": "Opus 4.5",
-      "commits": 15
-    },
-    {
       "name": "Sonnet 4.5",
       "commits": 8
     },
@@ -53,6 +49,10 @@
     },
     {
       "name": "Sonnet 4.6",
+      "commits": 6
+    },
+    {
+      "name": "Opus 4.5",
       "commits": 6
     },
     {
